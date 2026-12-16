@@ -1,0 +1,1 @@
+**Spectral Systems LLC** | United States | CAGE: `268E1` | UEI: `VTP2JPCJU3D9` | Concept DOI: [`10.5281/zenodo.24047901`](https://doi.org/10.5281/zenodo.24047901) | Apache-2.0 Public Verification Suite (Zone-1 Silicon Reserved under DFARS 252.227-7018 & DEAR 48 C.F.R. 952.227-14; All Patents Pending).
